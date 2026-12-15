@@ -2,7 +2,7 @@
 
 Subclasses several [dom4j](https://dom4j.github.io/) classes and provides CSS functionality to it.
 
-[License](LICENSE.txt) is BSD 3-clause.
+[License](LICENSE.txt) is BSD 2-clause.
 
 See the [latest Release Notes](RELEASE_NOTES.md).
 
@@ -48,14 +48,13 @@ repositories {
             //includeGroup 'io.sf.jclf'
             //includeGroup 'io.sf.w3'
 
+            includeGroup 'io.github.carlosame'
             includeGroup 'xmlpull'
             includeGroup 'xpp3'
         }
     }
 }
 ```
-please use this repository **only** for the artifact groups listed in the `includeGroup` statements.
-
 Then, in your `build.gradle` file:
 ```groovy
 dependencies {
@@ -75,14 +74,14 @@ and optional library packages are the following:
 ### Compile-time dependencies
 
 - The [css4j](https://github.com/css4j/css4j/releases) library (and its transitive
-  dependencies); version 6.0 or higher is recommended (compatibility with 7.0 or
+  dependencies); version 6.2.2 or higher is recommended (compatibility with 7.0 or
   higher is not guaranteed).
 
 - The [css4j-agent](https://github.com/css4j/css4j-agent/releases) library;
-  version 6.0 or higher is recommended (compatibility with 7.0 or higher is
+  version 6.1 or higher is recommended (compatibility with 7.0 or higher is
   not guaranteed). **It is optional at runtime.**
 
-- The [dom4j](https://github.com/dom4j/dom4j) JAR package (tested with 2.1.4).
+- The [dom4j](https://github.com/dom4j/dom4j) JAR package (tested with 2.1.5).
   Requires at least version 2.1.4 to compile and run the tests, but you
   should be able to run the resulting jar file with dom4j 1.6 if you are stuck with it.
 
@@ -96,7 +95,7 @@ and optional library packages are the following:
 - A recent version of [JUnit 5](https://junit.org/junit5/).
 
 - [Jaxen](https://github.com/jaxen-xpath/jaxen), this software was tested with
-  version 1.2.0.
+  version 2.0.0.
 
 - [SLF4J](http://www.slf4j.org/), which is a logging package.
 
