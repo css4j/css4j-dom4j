@@ -14,7 +14,6 @@ plugins {
 	id 'maven-publish'
 	id 'signing'
 	id 'checkstyle'
-	id 'org.gradlex.extra-java-module-info' version "${extraJavaModuleInfoVersion}"
 }
 
 group = 'io.sf.carte'
@@ -64,17 +63,13 @@ dependencies {
 	xmlpullImplementation "xpp3:xpp3_min:${xpp3Version}"
 	testImplementation group: 'io.sf.carte', name: 'css4j', classifier: 'tests',
 		version: "{$css4jVersion}"
+	testImplementation "io.github.carlosame:htmlparser:${htmlparserVersion}"
 	testImplementation "jaxen:jaxen:${jaxenVersion}"
 	testImplementation "org.slf4j:slf4j-api:${slf4jVersion}"
 	testImplementation "org.junit.jupiter:junit-jupiter:${junitVersion}"
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 	// css4j tests still use JUnit 4
 	testImplementation "org.junit.vintage:junit-vintage-engine:${junitVersion}"
-}
-
-extraJavaModuleInfo {
-	failOnMissingModuleInfo.set(false)
-	automaticModule('htmlparser-1.4.16.jar', 'htmlparser')
 }
 
 checkstyle {
@@ -94,6 +89,7 @@ repositories {
 			includeGroup 'io.sf.jclf'
 			includeGroup 'xmlpull'
 			includeGroup 'xpp3'
+			includeGroup 'io.github.carlosame'
 		}
 	}
 }
