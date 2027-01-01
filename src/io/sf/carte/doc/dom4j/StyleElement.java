@@ -1,6 +1,6 @@
 /*
 
- Copyright (c) 2005-2026, Carlos Amengual.
+ Copyright (c) 2005-2027, Carlos Amengual.
 
  Licensed under a BSD-style License. You can find the license here:
  https://css4j.github.io/LICENSE.txt
